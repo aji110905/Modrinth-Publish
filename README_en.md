@@ -1,5 +1,7 @@
 # Modrinth Publish
 
+> This project has been merged into [Spindle](https://github.com/aji110905/Spindle)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/aji110905/Modrinth-Publish/blob/release/LICENSE)
 
 [**中文**](https://github.com/aji110905/Modrinth-Publish/blob/release/README.md) | **English**
